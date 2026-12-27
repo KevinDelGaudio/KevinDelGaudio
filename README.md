@@ -17,7 +17,7 @@ I'm curious about a lot of things, in and out of work.
 | Project | What it does |
 |---|---|
 | [HemaClone](https://github.com/KevinDelGaudio/HemaClone) | Clonal haematopoiesis calling from blood sequencing, without a matched normal |
-| [suim-semantic-segmentation](https://github.com/KevinDelGaudio/suim-semantic-segmentation) | Underwater scene segmentation into 8 classes, with a Streamlit demo |
+| [suim-semantic-segmentation](https://github.com/KevinDelGaudio/suim-semantic-segmentation) | Underwater scene segmentation into 8 classes, with a [live demo](https://suim-segmentation.streamlit.app/) |
 | [ifood2019](https://github.com/KevinDelGaudio/ifood2019-supervised-vs-selfsupervised) | Supervised and self-supervised CNNs for food recognition, with Angelica Iseni |
 | [jupyterlab-knit](https://github.com/KevinDelGaudio/jupyterlab-knit) | An RStudio-style Knit button for JupyterLab |
 | [SNVfromVCF](https://github.com/KevinDelGaudio/SNVfromVCF) | R package that extracts SNVs with their sequence context |
